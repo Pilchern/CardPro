@@ -251,10 +251,22 @@
     "last_flagged": "2026-11-29",
     "price": 39.0
   },
+  "https://www.ebay.com/itm/117554046119": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 0.99,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/117554531982": {
     "first_seen": "2026-12-04",
     "last_flagged": "2026-12-04",
     "price": 34.0,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/117558671817": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 0.25,
     "shown_only": true
   },
   "https://www.ebay.com/itm/128028749434": {
@@ -1095,6 +1107,12 @@
     "last_flagged": "2026-12-05",
     "price": 20.0
   },
+  "https://www.ebay.com/itm/128231254923": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 0.99,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/128231436175": {
     "first_seen": "2026-12-04",
     "last_flagged": "2026-12-04",
@@ -1113,6 +1131,12 @@
     "price": 38.99,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/128235985560": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 20.0,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/128236710830": {
     "first_seen": "2026-12-06",
     "last_flagged": "2026-12-06",
@@ -1123,6 +1147,12 @@
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
     "price": 26.0,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/128242171601": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 40.0,
     "shown_only": true
   },
   "https://www.ebay.com/itm/137622657102": {
@@ -1767,7 +1797,7 @@
   },
   "https://www.ebay.com/itm/147698355420": {
     "first_seen": "2026-11-26",
-    "last_flagged": "2026-12-08",
+    "last_flagged": "2026-12-10",
     "price": 59.99
   },
   "https://www.ebay.com/itm/147700181638": {
@@ -1822,6 +1852,12 @@
     "first_seen": "2026-12-01",
     "last_flagged": "2026-12-01",
     "price": 348.0,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/147712340711": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 9.99,
     "shown_only": true
   },
   "https://www.ebay.com/itm/147714324065": {
@@ -2271,6 +2307,12 @@
     "price": 16.83,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/168912705018": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 19.99,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/178473384762": {
     "first_seen": "2026-09-11",
     "last_flagged": "2026-09-11",
@@ -2655,6 +2697,18 @@
     "first_seen": "2026-12-05",
     "last_flagged": "2026-12-05",
     "price": 26.95
+  },
+  "https://www.ebay.com/itm/198854681803": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 22.5,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/198858021494": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 40.0,
+    "shown_only": true
   },
   "https://www.ebay.com/itm/206575451885": {
     "first_seen": "2026-10-17",
@@ -3146,6 +3200,12 @@
     "price": 100.0,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/206742839417": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 3.85,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/206742844613": {
     "first_seen": "2026-12-04",
     "last_flagged": "2026-12-04",
@@ -3204,6 +3264,12 @@
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
     "price": 35.0,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/206756861018": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 29.99,
     "shown_only": true
   },
   "https://www.ebay.com/itm/227564402686": {
@@ -3516,6 +3582,12 @@
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
     "price": 20.0,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/227653353554": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 74.99,
     "shown_only": true
   },
   "https://www.ebay.com/itm/237021406010": {
@@ -3978,6 +4050,12 @@
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
     "price": 20.0,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/237236893939": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 46.83,
     "shown_only": true
   },
   "https://www.ebay.com/itm/257789311006": {
@@ -4473,6 +4551,12 @@
     "price": 20.0,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/267866909488": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 19.95,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/278301002589": {
     "first_seen": "2026-08-21",
     "last_flagged": "2026-08-21",
@@ -4722,6 +4806,12 @@
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
     "price": 1.25,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/287789746458": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 50.0,
     "shown_only": true
   },
   "https://www.ebay.com/itm/298289749162": {
@@ -5079,10 +5169,22 @@
     "price": 0.99,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/307311039787": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 49.0,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/307311188845": {
     "first_seen": "2026-12-01",
     "last_flagged": "2026-12-01",
     "price": 29.99,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/307312378147": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 0.99,
     "shown_only": true
   },
   "https://www.ebay.com/itm/307314223467": {
@@ -6407,6 +6509,11 @@
     "price": 42.0,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/366859770902": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 100.0
+  },
   "https://www.ebay.com/itm/366859920558": {
     "first_seen": "2026-12-05",
     "last_flagged": "2026-12-05",
@@ -6423,6 +6530,24 @@
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
     "price": 34.99,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/366869034469": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 20.0,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/366869429809": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 51.0,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/366871691896": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 0.99,
     "shown_only": true
   },
   "https://www.ebay.com/itm/377437303654": {
@@ -7191,10 +7316,28 @@
     "price": 149.95,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/377709575105": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 6.5,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/377710554233": {
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
     "price": 99.99,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/377712008044": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 19.5,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/377719145344": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 65.36,
     "shown_only": true
   },
   "https://www.ebay.com/itm/398310661674": {
@@ -7743,6 +7886,12 @@
     "price": 25.0,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/407419399584": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 30.0,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/800543302428": {
     "first_seen": "2026-08-21",
     "last_flagged": "2026-08-21",
@@ -8274,7 +8423,7 @@
   },
   "https://www.ebay.com/itm/801011199289": {
     "first_seen": "2026-12-06",
-    "last_flagged": "2026-12-08",
+    "last_flagged": "2026-12-10",
     "price": 29.99
   },
   "https://www.ebay.com/itm/801011204969": {
@@ -8292,6 +8441,12 @@
     "first_seen": "2026-12-06",
     "last_flagged": "2026-12-06",
     "price": 119.99,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/801023820851": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 100.0,
     "shown_only": true
   },
   "https://www.ebay.com/itm/820028489867": {
@@ -8692,6 +8847,18 @@
     "price": 34.99,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/820446878125": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 5.5,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/820449849711": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 1.0,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/820450312713": {
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
@@ -9038,7 +9205,7 @@
   },
   "https://www.ebay.com/itm/840197829182": {
     "first_seen": "2026-12-06",
-    "last_flagged": "2026-12-08",
+    "last_flagged": "2026-12-10",
     "price": 29.99
   },
   "https://www.ebay.com/itm/860035543609": {
@@ -9510,6 +9677,12 @@
     "price": 27.92,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/860200470992": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 0.75,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/860205407233": {
     "first_seen": "2026-12-05",
     "last_flagged": "2026-12-05",
@@ -9526,6 +9699,18 @@
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
     "price": 69.99,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/860214049195": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 15.99,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/860220148518": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 45.99,
     "shown_only": true
   },
   "https://www.ebay.com/itm/880008075036": {
@@ -10222,7 +10407,7 @@
   },
   "https://www.ebay.com/itm/900135400738": {
     "first_seen": "2026-12-01",
-    "last_flagged": "2026-12-08",
+    "last_flagged": "2026-12-10",
     "price": 35.0
   },
   "https://www.ebay.com/itm/900137403961": {
@@ -10604,6 +10789,18 @@
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
     "price": 34.99,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/920230996147": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 30.0,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/920238245120": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 85.0,
     "shown_only": true
   },
   "https://www.ebay.com/itm/940005934597": {
@@ -10993,6 +11190,12 @@
     "first_seen": "2026-12-03",
     "last_flagged": "2026-12-03",
     "price": 20.5,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/940134264596": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 11.99,
     "shown_only": true
   },
   "https://www.ebay.com/itm/940135411228": {
@@ -11414,6 +11617,12 @@
     "price": 20.5,
     "shown_only": true
   },
+  "https://www.ebay.com/itm/960274403297": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 1.0,
+    "shown_only": true
+  },
   "https://www.ebay.com/itm/960277359739": {
     "first_seen": "2026-12-06",
     "last_flagged": "2026-12-06",
@@ -11424,6 +11633,12 @@
     "first_seen": "2026-12-08",
     "last_flagged": "2026-12-08",
     "price": 99.99,
+    "shown_only": true
+  },
+  "https://www.ebay.com/itm/960292644874": {
+    "first_seen": "2026-12-10",
+    "last_flagged": "2026-12-10",
+    "price": 34.0,
     "shown_only": true
   }
 }
