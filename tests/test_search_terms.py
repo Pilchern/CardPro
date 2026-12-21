@@ -181,14 +181,19 @@ def test_every_watchlist_player_gets_a_search_before_anyone_gets_a_second():
         (i for i, s in enumerate(plan) if any(e.player == s.player for e in plan[:i])),
         len(plan),
     )
-    assert first_repeat >= len(WATCHLIST)
+    # The watchlist can hold more players than the plan has searches; then
+    # every search in the plan goes to a different player.
+    assert first_repeat >= min(len(WATCHLIST), search_terms.DEFAULT_SEARCH_BUDGET)
 
 
 def test_the_plan_attacks_both_measured_gaps_not_just_the_larger_one():
     # Graded coverage and set_name resolution are separate problems: of the
     # 11 graded observations in the corpus, 0 resolved a set_name, so graded
     # queries cannot be assumed to fix set_name too.
-    kinds = {s.kind for s in search_terms.plan(WATCHLIST)}
+    # Half a budget's worth of players: past one player per search, the plan
+    # is all first (graded) searches by design.
+    players = WATCHLIST[:search_terms.DEFAULT_SEARCH_BUDGET // 2]
+    kinds = {s.kind for s in search_terms.plan(players)}
     assert search_terms.KIND_GRADED in kinds
     assert search_terms.KIND_SET in kinds
 
