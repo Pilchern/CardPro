@@ -982,7 +982,17 @@ class TestRealProductionCorpus:
                 observations.append(dict(obs, player=player, card_type=card_type))
         return observations
 
+    #: The replay visits every stored listing and five tests read it. Run once
+    #: and shared: repeating it took 8-13 of the job's 15 minutes by Dec 2026.
+    _replayed = None
+
     def _matches(self):
+        cls = type(self)
+        if cls._replayed is None:
+            cls._replayed = list(self._replay())
+        return cls._replayed
+
+    def _replay(self):
         observations = self._observations()
         engine = comps.CompEngine(observations, min_comps_required=3, today=TODAY)
         for obs in observations:
